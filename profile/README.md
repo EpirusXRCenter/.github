@@ -1,109 +1,55 @@
-
 <div align="center">
 
-# Epirus XR Center & IEEE Student Branch UOI | Arta
+# PROJECT HUB
 
-### One Community. Endless Possibilities.
+### Epirus XR Center · HCILAB · IEEE Student Branch UOI | Arta
 
-**Research · Innovation · Education · Technology**
-
-University of Ioannina  
-Department of Informatics and Telecommunications
+**University of Ioannina — Department of Informatics and Telecommunications**
 
 [![XR Center](https://img.shields.io/badge/EPIRUS-XR_CENTER-00B8D4?style=for-the-badge)](https://xrcenter.project.uoi.gr/)
 [![IEEE](https://img.shields.io/badge/IEEE-STUDENT_BRANCH-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeesbarta.dit.uoi.gr/)
-[![University](https://img.shields.io/badge/UNIVERSITY_OF-IOANNINA-17365D?style=for-the-badge)](https://www.uoi.gr/)
-
----
 
 ### Learn. Create. Collaborate. Innovate.
 
 </div>
 
-## 🌍 Welcome to Our Community
+---
 
-The official collaborative development hub of:
+## Explore our community
 
-- **Epirus XR Center**
-- **Human-Computer Interaction Laboratory — HCILAB**
-- **IEEE Student Branch UOI | Arta**
+A shared development space for students, researchers and mentors — from immersive technologies and AI to educational games, software and research.
 
-A shared space where students, researchers and developers transform ideas into meaningful technological solutions.
-
-## 🚀 Explore Our Ecosystem
-
-| Resource | Description |
+| Start here | What you can do |
 |---|---|
-| 🏆 [Project Showcase](https://github.com/EpirusXRCenter/project-showcase) | Explore our approved project presentations |
-| 📘 [Member Handbook](https://github.com/EpirusXRCenter/project-handbook) | Getting started and collaboration guidelines — members only |
-| 🥽 [Epirus XR Center](https://xrcenter.project.uoi.gr/) | Immersive experiences, research and innovation |
-| 🎓 [IEEE Student Branch](https://ieeesbarta.dit.uoi.gr/) | Student projects, activities and opportunities |
+| 🚀 [Project Showcase](https://github.com/EpirusXRCenter/project-showcase) | Explore approved public project presentations |
+| 📂 [My Projects](https://github.com/EpirusXRCenter?tab=repositories) | Find repositories you have permission to access |
+| 📘 [Member Handbook](https://github.com/EpirusXRCenter/project-handbook) | Simple Greek-language instructions for members |
+| 💻 [GitHub Desktop](https://desktop.github.com/) | Save and sync your work without terminal commands |
+| 🎓 [Demo Project](https://github.com/EpirusXRCenter/demo-project) | Practice with a private training repository (access required) |
 
-## 💡 What We Create
+## For our members
 
-| Research & Development | Technology & Innovation |
-|---|---|
-| Extended Reality — VR, AR, MR | Software Development |
-| Human-Computer Interaction | Artificial Intelligence |
-| Gamification & Serious Games | Digital Twins |
-| Educational Technology | Web & Mobile Applications |
-| Digital Health | IoT & Emerging Technologies |
+1. Ask your project coordinator for access using your GitHub username or profile link.
+2. Save your work in your private project repository using GitHub Desktop or the browser.
+3. Continue managing tasks in ClickUp and communicating in Discord.
+4. Deliver your completed project and choose whether you want a public presentation.
 
-## 🛠️ Our Technologies
+GitHub is optional during development; your coordinator can also help archive the completed project.
 
-<div align="center">
+## What we build
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity)
-![Unreal](https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unrealengine)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![CPP](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+XR · Human-Computer Interaction · AI · Digital Twins · Serious Games · Educational Technology · Software · Digital Health
 
-</div>
+## Your work, protected
 
-## 👥 For Our Members
-
-GitHub helps our members:
-
-- Store and organize their projects.
-- Maintain a history of their work.
-- Collaborate with teammates and mentors.
-- Recover previous versions.
-- Deliver completed projects.
-- Showcase their achievements when they choose to.
-
-New to GitHub? No problem!
-
-Read our [Member Handbook](https://github.com/EpirusXRCenter/project-handbook) or contact your project coordinator.
-
-## 🔐 Your Work, Protected
-
-We respect the privacy, choices and intellectual property of our contributors.
-
-Development repositories are private by default.
-
-Public project presentations require approval from the creators and responsible supervisors. Source code publication is a separate decision and requires appropriate authorization.
-
-You can showcase your project without making your source code public.
-
-## 🤝 Connect With Us
-
-<div align="center">
-
-[![XR Center](https://img.shields.io/badge/Visit-XR_CENTER-00B8D4?style=for-the-badge)](https://xrcenter.project.uoi.gr/)
-[![IEEE](https://img.shields.io/badge/Visit-IEEE_SB_ARTA-00629B?style=for-the-badge)](https://ieeesbarta.dit.uoi.gr/)
-[![Contact](https://img.shields.io/badge/Contact-Our_Team-17365D?style=for-the-badge)](mailto:epirusxrcenter@uoi.gr)
+Development repositories are private by default. Public presentations require approval from creators and responsible supervisors. Publishing source code requires separate authorization. Large files and independent backups belong in approved institutional storage; Git history is not a complete backup.
 
 ---
 
-**Building the future through technology, research and education.**
+<div align="center">
 
-Epirus XR Center · HCILAB · IEEE Student Branch UOI | Arta
+[Epirus XR Center](https://xrcenter.project.uoi.gr/) · [IEEE SB UOI | Arta](https://ieeesbarta.dit.uoi.gr/) · [University of Ioannina](https://www.uoi.gr/)
 
-University of Ioannina — Greece
+**One community. Endless possibilities.**
 
 </div>
